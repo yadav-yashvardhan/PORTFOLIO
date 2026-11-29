@@ -255,7 +255,7 @@ const Projects = () => {
         'Scroll-linked progress indicator and accessible responsive layout',
       ],
       liveUrl: '',
-      githubUrl: 'https://github.com/yadav-yashvardhan/My-Portfolio',
+      githubUrl: 'https://github.com/yadav-yashvardhan/PORTFOLIO',
       featured: false,
       status: 'Live',
     },
