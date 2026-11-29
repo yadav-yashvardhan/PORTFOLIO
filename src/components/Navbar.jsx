@@ -3,7 +3,7 @@ import { Menu, X, ArrowUpRight, Command } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1do5sD_Sl6BUjKOAt54U5V1UhARX1kKk2/view?usp=drive_link";
+  "https://drive.google.com/file/d/1fBvbnITHcoaar4twc5RcHC50uoc8W9Y8/view?usp=drive_link";
 
 const navLinks = [
   { href: "#home", id: "home", title: "Home" },
