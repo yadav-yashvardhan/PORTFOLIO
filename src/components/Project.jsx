@@ -254,7 +254,7 @@ const Projects = () => {
         'Command Palette (Ctrl/Cmd + K) for instant navigation & clipboard actions',
         'Scroll-linked progress indicator and accessible responsive layout',
       ],
-      liveUrl: '',
+      liveUrl: 'https://portfolio-brown-ten-qby4ke5eqb.vercel.app/',
       githubUrl: 'https://github.com/yadav-yashvardhan/PORTFOLIO',
       featured: false,
       status: 'Live',
